@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.loadestudio.tropa_infinita",
+        "sha256_cert_fingerprints": ["5F:8E:63:2F:7E:E7:32:34:02:1B:29:2B:2B:BF:83:0E:CA:43:DA:A4:61:D9:19:F6:95:F2:95:85:04:F9:FA:31"]
+      }
+    }]
